@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nihal Seth | Portfolio</title>
+  <style>
+    :root{
+      --pink:#ff5fa2;
+      --pink-dark:#e83e8c;
+      --white:#ffffff;
+      --bg:#fff5f9;
+      --text:#2b2b2b;
+      --muted:#6b6b6b;
+      --card:#ffffff;
+      --shadow:0 10px 30px rgba(232,62,140,.12);
+      --border:#ffd4e6;
+    }
+    *{box-sizing:border-box}
+    body{
+      margin:0;
+      font-family:Arial, Helvetica, sans-serif;
+      background:linear-gradient(180deg,#fff 0%, var(--bg) 100%);
+      color:var(--text);
+      line-height:1.6;
+    }
+    .container{max-width:1100px;margin:0 auto;padding:24px}
+    .hero{
+      background:linear-gradient(135deg, rgba(255,95,162,.14), rgba(255,255,255,1));
+      border:1px solid var(--border);
+      border-radius:24px;
+      padding:48px 28px;
+      box-shadow:var(--shadow);
+      display:grid;
+      grid-template-columns:1.3fr .7fr;
+      gap:24px;
+      align-items:center;
+    }
+    .badge{
+      display:inline-block;
+      background:var(--pink);
+      color:#fff;
+      padding:8px 14px;
+      border-radius:999px;
+      font-size:14px;
+      font-weight:bold;
+      letter-spacing:.3px;
+    }
+    h1{margin:14px 0 10px;font-size:44px;color:var(--pink-dark)}
+    .subtitle{font-size:18px;color:var(--muted);max-width:650px}
+    .contact-box{
+      background:var(--card);
+      border:1px solid var(--border);
+      border-radius:20px;
+      padding:22px;
+      box-shadow:var(--shadow);
+    }
+    .contact-box h3{margin-top:0;color:var(--pink-dark)}
+    .contact-box a{color:var(--pink-dark);text-decoration:none;font-weight:bold}
+    section{margin-top:28px}
+    .section-title{font-size:28px;margin:0 0 16px;color:var(--pink-dark)}
+    .grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+    .card{
+      background:var(--card);
+      border:1px solid var(--border);
+      border-radius:18px;
+      padding:22px;
+      box-shadow:var(--shadow);
+    }
+    .card h3{margin-top:0;color:var(--pink-dark)}
+    ul{margin:0;padding-left:20px}
+    li{margin:8px 0}
+    .skills{
+      display:flex;flex-wrap:wrap;gap:12px
+    }
+    .skill{
+      background:#ffe3ef;
+      color:#b31257;
+      border:1px solid #ffc2da;
+      padding:10px 14px;
+      border-radius:999px;
+      font-weight:600;
+    }
+    .timeline-item{margin-bottom:14px}
+    .timeline-item strong{color:var(--pink-dark)}
+    footer{
+      text-align:center;
+      padding:24px 0 10px;
+      color:var(--muted);
+      font-size:14px;
+    }
+    @media (max-width: 768px){
+      .hero{grid-template-columns:1fr;padding:30px 20px}
+      h1{font-size:34px}
+      .grid{grid-template-columns:1fr}
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="hero">
+      <div>
+        <span class="badge">Mechanical Engineering Student</span>
+        <h1>Nihal Seth</h1>
+        <p class="subtitle">I am pursuing a B.Tech in Mechanical Engineering and I enjoy applying technical skills to practical design and problem-solving projects.</p>
+      </div>
+      <div class="contact-box">
+        <h3>Contact</h3>
+        <p><strong>Email:</strong> <a href="mailto:n.seth@gmail.com">n.seth@gmail.com</a></p>
+        <p><strong>Location:</strong> Bhilwara, Rajasthan, India</p>
+      </div>
+    </div>
+
+    <section>
+      <h2 class="section-title">About Me</h2>
+      <div class="card">
+        <p>I am a motivated mechanical engineering student with a strong interest in CAD design, embedded systems, and office productivity tools. I enjoy learning quickly, working in teams, and solving problems with a practical mindset.</p>
+      </div>
+    </section>
+
+    <section>
+      <h2 class="section-title">Skills</h2>
+      <div class="card">
+        <h3>Technical Skills</h3>
+        <div class="skills">
+          <span class="skill">AutoCAD</span>
+          <span class="skill">SolidWorks</span>
+          <span class="skill">Arduino</span>
+          <span class="skill">MS Office</span>
+        </div>
+        <h3 style="margin-top:22px;">Soft Skills</h3>
+        <div class="skills">
+          <span class="skill">Team Work</span>
+          <span class="skill">Quick Learner</span>
+          <span class="skill">Problem Solving</span>
+          <span class="skill">Good Communication</span>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2 class="section-title">Education</h2>
+      <div class="card">
+        <div class="timeline-item">
+          <strong>B.Tech in Mechanical Engineering</strong>
+          <div>Pursuing currently</div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2 class="section-title">Projects / Interests</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>CAD Design</h3>
+          <p>Creating technical drawings and 3D models using AutoCAD and SolidWorks.</p>
+        </div>
+        <div class="card">
+          <h3>Arduino Projects</h3>
+          <p>Working on electronics and automation ideas using Arduino-based systems.</p>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      © 2026 Nihal Seth. All rights reserved.
+    </footer>
+  </div>
+</body>
+</html>
